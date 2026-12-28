@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: unicode-display_width
-  version: "2.6.0"
+  version: "3.3.0"
   ruby_min: "3.3"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://rubygems.org/downloads/${{ name }}-${{ version }}.gem
-  sha256: 12279874bba6d5e4d2728cef814b19197dbb10d7a7837a869bab65da943b7f5a
+  sha256: 4b7aa66a4b11db50f6f7e98411215cd0dd10eaecb665d36eec5bcacb3fa0b613
 
 build:
   number: 0
